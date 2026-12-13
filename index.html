@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quinta Estudio · Tu contenido, grabado como se debe</title>
+<meta name="description" content="Estudio de creación de contenido de 16 m² en Valencia, Venezuela. Luces y micrófono ya montados. Se renta por hora o por jornada.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Quinta Estudio · Tu contenido, grabado como se debe">
+<meta property="og:description" content="16 m² con luces y micrófono ya montados. Llegas, grabas, te vas con el material.">
+<meta property="og:image" content="/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#241E58">
+<link rel="icon" href="/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --indigo-50:#F1F0FB; --indigo-100:#E2E0F7; --indigo-200:#C5C1EF; --indigo-300:#9C96E0;
+  --indigo-500:#5348C4; --indigo-600:#3F3696; --indigo-800:#241E58; --indigo-900:#171339;
+  --crema-50:#FDFCF8; --crema-100:#FAF6EE; --crema-200:#F3ECDF; --crema-300:#E8DECB; --blanco:#FFFFFF;
+  --mandarina:#FF6B35; --mandarina-100:#FFE4D6; --chicle:#F2568F; --chicle-100:#FFE0EC;
+  --lila:#C79BEA; --lila-100:#F3E7FB; --petroleo:#14566A; --petroleo-100:#DCEFF4;
+  --n900:#16131F; --n800:#262331; --n600:#575466; --n500:#7B7889; --n300:#D2D0DB; --n200:#E6E5EC;
+  --display:"Bricolage Grotesque", system-ui, sans-serif;
+  --sans:"Plus Jakarta Sans", system-ui, sans-serif;
+  --mono:"JetBrains Mono", ui-monospace, monospace;
+  --ease:cubic-bezier(.34,1.24,.44,1);
+  --shadow:0 18px 40px -18px rgba(36,30,88,.35), 0 2px 6px -2px rgba(36,30,88,.12);
+  --shadow-hi:0 26px 50px -20px rgba(36,30,88,.42), 0 4px 10px -4px rgba(36,30,88,.14);
+  --wrap:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--crema-100);color:var(--n800);font:400 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,svg{display:block}
+a{color:var(--indigo-600)}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 28px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+:focus-visible{outline:2px solid var(--indigo-500);outline-offset:3px;border-radius:8px}
+
+/* type stack */
+.label{display:flex;align-items:center;gap:12px;font:700 12px/1 var(--sans);letter-spacing:.13em;text-transform:uppercase;color:var(--indigo-600)}
+.label .n{color:var(--indigo-300);font-weight:600}
+.label::after{content:"";flex:1;height:1px;background:var(--n200);max-width:520px}
+.on-dark .label{color:var(--lila)} .on-dark .label .n{color:var(--indigo-300)} .on-dark .label::after{background:rgba(255,255,255,.14)}
+h1,h2,h3{font-family:var(--display);font-weight:800;letter-spacing:-.03em;color:var(--indigo-900);text-wrap:balance}
+h1{font-size:clamp(48px,8.4vw,104px);line-height:.92;margin:22px 0 26px}
+h2{font-size:clamp(36px,5.6vw,72px);line-height:.95;margin:18px 0 20px}
+h3{font-size:clamp(20px,2.1vw,27px);line-height:1.1;font-weight:700}
+.lede{font-size:clamp(18px,1.8vw,22px);line-height:1.4;max-width:30ch;color:var(--n800)}
+.body{max-width:62ch;color:var(--n600)}
+.mono{font-family:var(--mono);font-weight:500}
+.on-dark h2,.on-dark h3{color:var(--crema-50)} .on-dark .body,.on-dark p{color:var(--indigo-200)}
+
+/* buttons + stickers */
+.btn{display:inline-flex;align-items:center;gap:10px;padding:17px 28px;border-radius:999px;background:var(--indigo-800);color:var(--crema-50);font:700 16px/1 var(--sans);text-decoration:none;border:2px solid var(--indigo-800);transition:transform 160ms var(--ease),background 160ms var(--ease)}
+.btn:hover{background:var(--indigo-900);border-color:var(--indigo-900);transform:translateY(-2px)}
+.btn:active{transform:translateY(2px)}
+.btn svg{width:20px;height:20px}
+.btn.light{background:var(--crema-50);color:var(--indigo-800);border-color:var(--crema-50)}
+.btn.light:hover{background:var(--indigo-100);border-color:var(--indigo-100)}
+.btn.ghost{background:transparent;color:var(--indigo-800);border-color:var(--indigo-200)}
+.btn.ghost:hover{background:var(--indigo-50)}
+.sticker{display:inline-block;padding:9px 16px;border-radius:999px;font:700 12px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;transform:rotate(-4deg)}
+.sticker.mandarina{background:var(--mandarina);color:#fff}
+.sticker.lila{background:var(--lila);color:var(--indigo-900)}
+.sticker.chicle{background:var(--chicle);color:#fff}
+.badge{display:inline-block;padding:8px 14px;border-radius:999px;background:var(--indigo-50);color:var(--indigo-800);font:700 11px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase}
+
+/* pendiente marker */
+.pend{display:inline-block;font:500 .82em/1.3 var(--mono);background:var(--mandarina-100);color:#A3401B;border:1.5px dashed #E8875F;border-radius:6px;padding:1px 7px}
+
+/* blobs */
+.blob{position:absolute;pointer-events:none;z-index:0}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(10px);transition:opacity 280ms var(--ease),transform 280ms var(--ease)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}*{scroll-behavior:auto!important}}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:20;background:rgba(250,246,238,.86);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid transparent;transition:border-color 160ms}
+.nav.scrolled{border-color:var(--crema-300)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--indigo-800)}
+.logo img{height:40px;width:auto}
+.nav .btn{padding:13px 22px;font-size:15px}
+.nav-links{display:flex;gap:28px;align-items:center}
+.nav-links a:not(.btn){color:var(--n800);text-decoration:none;font-weight:600;font-size:15px}
+.nav-links a:not(.btn):hover{color:var(--indigo-600)}
+@media (max-width:820px){.nav-links a:not(.btn){display:none}}
+
+/* hero */
+.hero{position:relative;padding:72px 0 110px;overflow:hidden}
+.hero .grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;position:relative;z-index:1}
+.hero-cta{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:36px}
+.facts{display:flex;gap:10px;flex-wrap:wrap;margin-top:40px}
+.facts span{font:500 13px/1 var(--mono);color:var(--indigo-600);background:var(--blanco);border-radius:999px;padding:10px 14px;box-shadow:0 6px 18px -10px rgba(36,30,88,.3)}
+.photo{position:relative;aspect-ratio:4/5;border-radius:32px;background:
+  repeating-linear-gradient(-45deg,var(--crema-200) 0 14px,var(--crema-300) 14px 15px);
+  box-shadow:var(--shadow-hi);display:grid;place-items:center;text-align:center;color:var(--n600);border:2px dashed var(--crema-300)}
+.photo .ph{display:grid;gap:10px;justify-items:center;font:700 11px/1.3 var(--sans);letter-spacing:.12em;text-transform:uppercase;padding:20px}
+.photo .ph svg{width:26px;height:26px;color:var(--indigo-600)}
+.hero .photo-wrap{position:relative}
+.hero .photo-wrap .sticker{position:absolute;bottom:34px;left:-26px;z-index:2;font-size:13px;padding:12px 18px}
+@media (max-width:900px){.hero .grid{grid-template-columns:1fr}.hero .photo{aspect-ratio:4/3}.hero .photo-wrap .sticker{left:16px;bottom:-14px}}
+
+/* sections */
+section{position:relative}
+.pad{padding:120px 0}
+@media (max-width:700px){.pad{padding:84px 0}}
+
+/* profiles */
+.cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:54px}
+.card{background:var(--blanco);border-radius:24px;padding:34px 30px 32px;box-shadow:var(--shadow);transition:transform 160ms var(--ease),box-shadow 160ms var(--ease);position:relative}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hi)}
+.card .ic{width:54px;height:54px;border-radius:16px;display:grid;place-items:center;margin-bottom:26px;background:var(--indigo-50);color:var(--indigo-800)}
+.card .ic svg{width:26px;height:26px}
+.card h3{margin-bottom:12px}
+.card p{color:var(--n600);font-size:16px}
+@media (max-width:900px){.cards3{grid-template-columns:1fr}}
+
+/* espacio (dark) */
+.dark{background:var(--indigo-800);color:var(--indigo-200);overflow:hidden}
+.esp{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:start;position:relative;z-index:1}
+.plan-box{position:relative}
+.plan{display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(4,1fr);gap:8px;aspect-ratio:1;
+  grid-template-areas:"mesa mesa silla fondo" "mesa mesa silla fondo" "spot spot aux fondo" "spot spot aux entrada";
+  background:rgba(255,255,255,.05);padding:8px;border-radius:24px;border:2px solid rgba(255,255,255,.12)}
+.zone{border-radius:16px;background:rgba(255,255,255,.07);border:2px solid transparent;padding:14px;display:flex;flex-direction:column;justify-content:flex-end;
+  color:var(--crema-50);font:700 14px/1.15 var(--sans);transition:background 160ms var(--ease),color 160ms var(--ease),transform 160ms var(--ease);cursor:default}
+.zone small{font:500 11px/1 var(--mono);color:var(--indigo-300);margin-bottom:6px;transition:color 160ms}
+.zone.on{background:var(--lila);color:var(--indigo-900);transform:scale(.98)}
+.zone.on small{color:var(--indigo-800)}
+.zone.door{background:transparent;border:2px dashed rgba(255,255,255,.16);color:var(--indigo-300);font-weight:500;font-size:12px}
+.z-mesa{grid-area:mesa}.z-fondo{grid-area:fondo}.z-silla{grid-area:silla}.z-spot{grid-area:spot}.z-aux{grid-area:aux}.z-door{grid-area:entrada}
+.plan-cap{display:flex;justify-content:space-between;margin-top:14px;font:500 12px/1 var(--mono);color:var(--indigo-300)}
+.plan-box .sticker{position:absolute;top:-16px;right:-10px;z-index:2;transform:rotate(5deg)}
+.areas{list-style:none;margin:30px 0 26px;border-top:1px solid rgba(255,255,255,.14)}
+.areas li{border-bottom:1px solid rgba(255,255,255,.14)}
+.areas button{all:unset;box-sizing:border-box;width:100%;display:grid;grid-template-columns:200px 1fr;gap:16px;padding:15px 0;cursor:pointer;transition:padding 160ms var(--ease)}
+.areas button:hover,.areas button.on{padding-left:10px}
+.areas button:focus-visible{outline:2px solid var(--lila);outline-offset:2px}
+.areas b{color:var(--crema-50);font-weight:700}
+.areas span{color:var(--indigo-200)}
+.equip{display:flex;gap:18px;flex-wrap:wrap;color:var(--crema-50);font-weight:600}
+.equip div{display:flex;align-items:center;gap:8px}
+.equip svg{width:20px;height:20px;color:var(--lila)}
+@media (max-width:960px){.esp{grid-template-columns:1fr;gap:50px}.areas button{grid-template-columns:1fr;gap:2px}}
+
+/* proof */
+.logos{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:46px}
+.logos div{height:86px;border-radius:16px;border:2px dashed var(--crema-300);display:grid;place-items:center;font:500 11px/1 var(--mono);color:var(--n500)}
+.testis{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:22px}
+.testi{background:var(--blanco);border-radius:24px;padding:34px;border:2px dashed var(--crema-300)}
+.testi q{display:block;font:700 22px/1.3 var(--display);letter-spacing:-.02em;color:var(--n500);quotes:none;margin-bottom:22px}
+.testi .who{display:flex;align-items:center;gap:12px;font-size:14px;color:var(--n500)}
+.testi .who i{width:42px;height:42px;border-radius:50%;background:var(--crema-200)}
+@media (max-width:820px){.logos{grid-template-columns:repeat(2,1fr)}.testis{grid-template-columns:1fr}}
+
+/* problems */
+.probs{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:start}
+.plist{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.plist li{display:flex;gap:12px;align-items:flex-start;background:var(--blanco);border-radius:16px;padding:18px 18px;font-weight:500;color:var(--n800);font-size:16px;line-height:1.4;box-shadow:0 8px 22px -16px rgba(36,30,88,.35)}
+.plist svg{flex:none;width:20px;height:20px;color:var(--mandarina);margin-top:1px}
+@media (max-width:960px){.probs{grid-template-columns:1fr;gap:30px}}
+@media (max-width:600px){.plist{grid-template-columns:1fr}}
+
+/* mistakes */
+.mist{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:54px}
+.m{background:var(--crema-50);border:2px solid var(--indigo-800);border-radius:24px;padding:32px 28px;box-shadow:6px 6px 0 var(--indigo-800);transition:transform 160ms var(--ease),box-shadow 160ms var(--ease)}
+.m:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--indigo-800)}
+.m .num{font:800 64px/.8 var(--display);color:var(--chicle);letter-spacing:-.04em;margin-bottom:22px}
+.m h3{margin-bottom:14px}
+.m p{color:var(--n600);font-size:16px}
+@media (max-width:900px){.mist{grid-template-columns:1fr}}
+
+/* plans */
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:54px;align-items:stretch}
+.plan-card{background:var(--blanco);border-radius:32px;padding:36px 32px;box-shadow:var(--shadow);display:flex;flex-direction:column;position:relative}
+.plan-card.main{background:var(--indigo-800);color:var(--indigo-200)}
+.plan-card.main h3,.plan-card.main .price{color:var(--crema-50)}
+.plan-card .badge{align-self:flex-start;margin-bottom:22px}
+.plan-card.main .badge{background:rgba(255,255,255,.1);color:var(--lila)}
+.plan-card .price{font:500 30px/1 var(--mono);color:var(--indigo-800);margin:18px 0 16px}
+.plan-card .price .pend{font-size:20px}
+.plan-card p{color:inherit;opacity:.92;font-size:16px;flex:1}
+.plan-card.soon{background:transparent;border:2px dashed var(--indigo-200);box-shadow:none}
+.plan-card.soon .sticker{position:absolute;top:-12px;right:22px}
+.plan-card .btn{margin-top:26px;justify-content:center}
+.incl{display:flex;flex-wrap:wrap;gap:22px 34px;margin-top:34px;color:var(--n600);font-size:15px}
+.incl div{display:flex;align-items:center;gap:9px}
+.incl svg{width:20px;height:20px;color:var(--indigo-600)}
+@media (max-width:900px){.plans{grid-template-columns:1fr}}
+
+/* nudge */
+.nudge{background:var(--indigo-800);border-radius:40px;padding:96px 64px;position:relative;overflow:hidden;text-align:left}
+.nudge h2{color:var(--crema-50);max-width:14ch;position:relative;z-index:1}
+.nudge p{color:var(--indigo-200);font-size:20px;max-width:36ch;position:relative;z-index:1;margin-bottom:34px}
+.nudge .btn{position:relative;z-index:1}
+@media (max-width:700px){.nudge{padding:64px 28px;border-radius:32px}}
+
+/* faq */
+.faq{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+.faq-group{font:700 12px/1 var(--sans);letter-spacing:.13em;text-transform:uppercase;color:var(--n500);margin:0 0 10px}
+.faq-group:not(:first-child){margin-top:42px}
+details{border-bottom:1px solid var(--n200)}
+details:first-of-type{border-top:1px solid var(--n200)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;align-items:center;padding:21px 0;font:700 18px/1.35 var(--sans);color:var(--indigo-900)}
+summary::-webkit-details-marker{display:none}
+summary svg{flex:none;width:20px;height:20px;color:var(--indigo-600);transition:transform 160ms var(--ease)}
+details[open] summary svg{transform:rotate(180deg)}
+summary:hover{color:var(--indigo-600)}
+details p{padding:0 40px 24px 0;color:var(--n600);max-width:62ch}
+@media (max-width:900px){.faq{grid-template-columns:1fr;gap:30px}}
+
+/* footer */
+footer{padding:80px 0 46px}
+.foot{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;border-top:1px solid var(--crema-300);padding-top:46px}
+.foot .stack{display:grid;gap:14px;color:var(--indigo-800)}
+.foot .stack img{height:60px;width:auto}
+.foot address{font-style:normal;color:var(--n600);font-size:15px;display:grid;gap:6px;text-align:right}
+.foot .legal{font:700 11px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--n500);margin-top:8px}
+@media (max-width:700px){.foot address{text-align:left}}
+</style>
+</head>
+<body>
+
+<!-- Iconos: Lucide 0.454.0, trazo 2 -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="iso" viewBox="8 10 124 100"><g fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round"><ellipse cx="70" cy="60" rx="10" ry="32" transform="rotate(14 70 60)"/><path d="M32 20C20 40 18 64 24 82c3 10 16 13 30 4"/><path d="M108 100c12-20 14-44 8-62-3-10-16-13-30-4"/></g></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></g></symbol>
+    <symbol id="i-chev" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></g></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></g></symbol>
+    <symbol id="i-building" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"/><path d="M10 6h4"/><path d="M10 10h4"/><path d="M10 14h4"/><path d="M10 18h4"/></g></symbol>
+    <symbol id="i-brief" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/><rect width="20" height="14" x="2" y="6" rx="2"/></g></symbol>
+    <symbol id="i-video" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5"/><rect x="2" y="6" width="14" height="12" rx="2"/></g></symbol>
+    <symbol id="i-mic" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><path d="M12 19v3"/></g></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></g></symbol>
+    <symbol id="i-layout" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="7" height="9" x="3" y="3" rx="1"/><rect width="7" height="5" x="14" y="3" rx="1"/><rect width="7" height="9" x="14" y="12" rx="1"/><rect width="7" height="5" x="3" y="16" rx="1"/></g></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></g></symbol>
+  </defs>
+</svg>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Quinta Estudio, inicio">
+      <img src="/img/logo-indigo.png" alt="Quinta Estudio" width="137" height="40">
+    </a>
+    <nav class="nav-links" aria-label="Principal">
+      <a href="#espacio">El espacio</a>
+      <a href="#reservar">Modalidades</a>
+      <a href="#preguntas">Preguntas</a>
+      <a class="btn js-book" href="#reservar">Agenda tu sesión</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- 1. Portada -->
+<section class="hero">
+  <svg class="blob" viewBox="0 0 400 400" style="width:620px;right:-170px;top:-190px" aria-hidden="true"><path fill="var(--lila-100)" d="M318 64c52 44 72 128 48 196s-96 124-176 120S30 316 14 240 34 82 104 40s162-20 214 24z"/></svg>
+  <svg class="blob" viewBox="0 0 200 200" style="width:240px;left:-110px;bottom:-60px" aria-hidden="true"><path fill="var(--mandarina-100)" d="M152 30c30 26 44 74 28 110s-62 60-104 50S6 140 10 96 44 12 86 6s36-2 66 24z"/></svg>
+  <div class="wrap grid">
+    <div>
+      <p class="label rv"><span class="n">01</span> Quinta 101 · Valencia</p>
+      <h1 class="rv">Tu contenido, grabado como se debe</h1>
+      <p class="lede rv">16 m² con luces y micrófono ya montados. Llegas, grabas, te vas con el material.</p>
+      <p class="body rv" style="margin-top:10px">Se renta por hora o por jornada.</p>
+      <div class="hero-cta rv">
+        <a class="btn js-book" href="#reservar">Agenda tu sesión <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <span class="sticker mandarina">Cupos abiertos</span>
+      </div>
+      <div class="facts rv" aria-label="Datos del espacio">
+        <span>16 m²</span><span>5 áreas</span><span>luz + micro instalados</span>
+      </div>
+    </div>
+    <div class="photo-wrap rv">
+      <div class="photo" role="img" aria-label="Foto del estudio (pendiente)">
+        <div class="ph"><svg aria-hidden="true"><use href="#i-camera"/></svg>Foto del espacio en uso<br><span class="pend">PENDIENTE</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 2. Perfiles -->
+<section class="pad" style="padding-top:40px">
+  <div class="wrap">
+    <p class="label rv"><span class="n">02</span> Para quién es</p>
+    <h2 class="rv">Un espacio, tres formas de usarlo</h2>
+    <div class="cards3">
+      <article class="card rv">
+        <div class="ic"><svg aria-hidden="true"><use href="#i-building"/></svg></div>
+        <h3>Marcas y empresas</h3>
+        <p>Necesitas contenido de redes cada mes y no quieres montar un set en la oficina. Vienes, grabas el lote del mes y vuelves a lo tuyo.</p>
+      </article>
+      <article class="card rv">
+        <div class="ic" style="background:var(--lila-100)"><svg aria-hidden="true"><use href="#i-brief"/></svg></div>
+        <h3>Agencias</h3>
+        <p>Tienes varios clientes y poco tiempo entre rodajes. Reservas el bloque, traes a tu equipo y entregas sin depender de una locación prestada.</p>
+      </article>
+      <article class="card rv">
+        <div class="ic" style="background:var(--mandarina-100)"><svg aria-hidden="true"><use href="#i-video"/></svg></div>
+        <h3>Creadores</h3>
+        <p>Grabas en tu cuarto y se nota. Quieres buena luz, buen sonido y un fondo limpio sin comprar equipo ni rearmar todo cada vez.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 3. El espacio -->
+<section class="dark pad on-dark" id="espacio">
+  <svg class="blob" viewBox="0 0 400 400" style="width:560px;right:-200px;top:-200px" aria-hidden="true"><path fill="#332A7C" d="M318 64c52 44 72 128 48 196s-96 124-176 120S30 316 14 240 34 82 104 40s162-20 214 24z"/></svg>
+  <div class="wrap esp">
+    <div>
+      <p class="label rv"><span class="n">03</span> El espacio</p>
+      <h2 class="rv">Chico a propósito</h2>
+      <p class="body rv">16 m² en la quinta 101. No es una productora ni un estudio de fotografía: es un ambiente bien montado para grabar contenido de redes y campañas, con cinco áreas que se acomodan a lo que vengas a grabar.</p>
+      <ul class="areas rv" id="areas">
+        <li><button type="button" data-z="mesa"><b>Mesa de 6 puestos</b><span>Reuniones, cursos y grabar a varias personas.</span></button></li>
+        <li><button type="button" data-z="fondo"><b>Fondo sólido</b><span>Contenido a cámara y retrato de marca.</span></button></li>
+        <li><button type="button" data-z="spot"><b>Spot de dos puestos</b><span>Entrevistas, podcast y conversaciones a dos.</span></button></li>
+        <li><button type="button" data-z="aux"><b>Mesas auxiliares</b><span>Producto, flat lay y detalle.</span></button></li>
+        <li><button type="button" data-z="silla"><b>Silla alta</b><span>Planos verticales de una persona.</span></button></li>
+      </ul>
+      <div class="equip rv">
+        <div><svg aria-hidden="true"><use href="#i-sun"/></svg>Luces instaladas</div>
+        <div><svg aria-hidden="true"><use href="#i-mic"/></svg>Micrófono instalado</div>
+      </div>
+      <p class="rv" style="margin-top:22px">Si traes tu propio equipo, también cabe.</p>
+    </div>
+    <div class="plan-box rv">
+      <span class="sticker lila">16 m²</span>
+      <div class="plan" id="plan" aria-label="Esquema de las cinco áreas del estudio">
+        <div class="zone z-mesa" data-z="mesa"><small>01</small>Mesa de 6 puestos</div>
+        <div class="zone z-fondo" data-z="fondo"><small>02</small>Fondo sólido</div>
+        <div class="zone z-silla" data-z="silla"><small>05</small>Silla alta</div>
+        <div class="zone z-spot" data-z="spot"><small>03</small>Spot de dos puestos</div>
+        <div class="zone z-aux" data-z="aux"><small>04</small>Mesas auxiliares</div>
+        <div class="zone door z-door">entrada</div>
+      </div>
+      <div class="plan-cap"><span>esquema ilustrativo · no a escala</span><span>4 × 4 m</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. Prueba -->
+<section class="pad">
+  <div class="wrap">
+    <p class="label rv"><span class="n">04</span> Ya grabaron aquí</p>
+    <h2 class="rv">Marcas que ya pasaron por la 101</h2>
+    <div class="logos rv" aria-label="Logos de clientes, pendientes">
+      <div>LOGO · PENDIENTE</div><div>LOGO · PENDIENTE</div><div>LOGO · PENDIENTE</div><div>LOGO · PENDIENTE</div><div>LOGO · PENDIENTE</div>
+    </div>
+    <div class="testis">
+      <figure class="testi rv">
+        <q>[TESTIMONIAL PLACEHOLDER] Aquí va un testimonio real de una marca que ya grabó en el estudio.</q>
+        <figcaption class="who"><i></i><span><span class="pend">Nombre · Marca</span></span></figcaption>
+      </figure>
+      <figure class="testi rv">
+        <q>[TESTIMONIAL PLACEHOLDER] Aquí va un segundo testimonio real, de una agencia o creador.</q>
+        <figcaption class="who"><i></i><span><span class="pend">Nombre · Marca</span></span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- 5. Problemas -->
+<section class="pad" style="padding-top:0">
+  <div class="wrap probs">
+    <div>
+      <p class="label rv"><span class="n">05</span> Si te suena</p>
+      <h2 class="rv">Grabar en cualquier lado cuesta más de lo que parece</h2>
+    </div>
+    <ul class="plist">
+      <li class="rv"><svg aria-hidden="true"><use href="#i-x"/></svg>Pierdes la primera hora montando luces.</li>
+      <li class="rv"><svg aria-hidden="true"><use href="#i-x"/></svg>El audio trae eco, tráfico o el aire acondicionado.</li>
+      <li class="rv"><svg aria-hidden="true"><use href="#i-x"/></svg>La luz de la ventana cambia a mitad de la toma.</li>
+      <li class="rv"><svg aria-hidden="true"><use href="#i-x"/></svg>El fondo distrae más que lo que dices.</li>
+      <li class="rv"><svg aria-hidden="true"><use href="#i-x"/></svg>Cada video sale con una cara distinta y la marca no se reconoce.</li>
+      <li class="rv"><svg aria-hidden="true"><use href="#i-x"/></svg>Pides prestada una oficina y grabas con prisa.</li>
+      <li class="rv"><svg aria-hidden="true"><use href="#i-x"/></svg>Compraste un aro de luz y sigue sin verse bien.</li>
+      <li class="rv"><svg aria-hidden="true"><use href="#i-x"/></svg>Agendar a tres personas en una casa es un rompecabezas.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- 6. Errores -->
+<section class="pad" style="padding-top:0">
+  <div class="wrap">
+    <p class="label rv"><span class="n">06</span> Lo que no funciona</p>
+    <h2 class="rv">Tres errores que vemos seguido</h2>
+    <div class="mist">
+      <article class="m rv">
+        <div class="num" aria-hidden="true">01</div>
+        <h3>Comprar equipo antes de tener dónde usarlo</h3>
+        <p>Luces y micrófono sin un espacio controlado siguen sonando y viéndose a casa. Aquí ya está todo montado: solo prendes y grabas.</p>
+      </article>
+      <article class="m rv">
+        <div class="num" aria-hidden="true">02</div>
+        <h3>Grabar un video cada vez que hace falta</h3>
+        <p>Así el contenido nunca alcanza. En un bloque de horas grabas el lote de la semana o del mes, con la misma luz y el mismo fondo.</p>
+      </article>
+      <article class="m rv">
+        <div class="num" aria-hidden="true">03</div>
+        <h3>Rentar más espacio del que necesitas</h3>
+        <p>Un estudio grande cobra por metros que no vas a usar. Para redes, entrevistas y producto, 16 m² bien pensados alcanzan y salen más rápido.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 7. Modalidades -->
+<section class="pad" id="reservar" style="padding-top:0">
+  <div class="wrap">
+    <p class="label rv"><span class="n">07</span> Modalidades</p>
+    <h2 class="rv">Elige cómo grabar</h2>
+    <div class="plans">
+      <article class="plan-card main rv">
+        <span class="badge">Lo más común</span>
+        <h3>Por hora</h3>
+        <div class="price">$<span class="pend">PENDIENTE</span>/h</div>
+        <p>El bloque suelto. Llegas, grabas y te vas.</p>
+        <a class="btn light js-book" href="#reservar">Agenda tu sesión <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </article>
+      <article class="plan-card rv">
+        <span class="badge">Lotes grandes</span>
+        <h3>Jornada</h3>
+        <div class="price">$<span class="pend">PENDIENTE</span></div>
+        <p>Un día entero de grabación para lotes grandes o varios clientes.</p>
+        <a class="btn ghost js-book" href="#reservar">Agenda tu jornada <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </article>
+      <article class="plan-card soon rv">
+        <span class="sticker chicle">Próximamente</span>
+        <span class="badge">Mensual</span>
+        <h3>Membresía</h3>
+        <div class="price" style="color:var(--n500)">—</div>
+        <p>Graba seguido. Aparta tus horas del mes.</p>
+      </article>
+    </div>
+    <div class="incl rv">
+      <div><svg aria-hidden="true"><use href="#i-layout"/></svg>Las cinco áreas</div>
+      <div><svg aria-hidden="true"><use href="#i-sun"/></svg>Luces instaladas</div>
+      <div><svg aria-hidden="true"><use href="#i-mic"/></svg>Micrófono instalado</div>
+      <div>Horario: <span class="pend">PENDIENTE</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 8. Último empujón -->
+<section class="pad" style="padding-top:0">
+  <div class="wrap">
+    <div class="nudge on-dark rv">
+      <svg class="blob" viewBox="0 0 400 400" style="width:520px;right:-140px;bottom:-220px" aria-hidden="true"><path fill="#3F3696" d="M318 64c52 44 72 128 48 196s-96 124-176 120S30 316 14 240 34 82 104 40s162-20 214 24z"/></svg>
+      <svg class="blob" viewBox="0 0 200 200" style="width:170px;right:230px;top:-70px" aria-hidden="true"><path fill="var(--mandarina)" d="M152 30c30 26 44 74 28 110s-62 60-104 50S6 140 10 96 44 12 86 6s36-2 66 24z"/></svg>
+      <p class="label" style="position:relative;z-index:1"><span class="n">08</span> Graba aquí</p>
+      <h2>Tu próximo lote de contenido cabe en 16 m²</h2>
+      <p>Elige el bloque, llega con tu idea y vete con el material.</p>
+      <a class="btn light js-book" href="#reservar">Agenda tu sesión <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- 9. Preguntas -->
+<section class="pad" id="preguntas" style="padding-top:0">
+  <div class="wrap faq">
+    <div>
+      <p class="label rv"><span class="n">09</span> Preguntas</p>
+      <h2 class="rv">Lo que nos preguntan antes de reservar</h2>
+    </div>
+    <div class="rv">
+      <p class="faq-group">Cómo funciona</p>
+      <details><summary>¿Cómo reservo?<svg aria-hidden="true"><use href="#i-chev"/></svg></summary><p>Tocas "Agenda tu sesión", eliges el bloque y te escribimos por WhatsApp para confirmarlo. <span class="pend">PENDIENTE: confirmar canal</span></p></details>
+      <details><summary>¿Cuál es el horario?<svg aria-hidden="true"><use href="#i-chev"/></svg></summary><p><span class="pend">PENDIENTE: horario</span>. Si necesitas grabar fuera de ese horario, pregúntanos y vemos si se puede.</p></details>
+      <details><summary>¿Cuánto es lo mínimo que puedo reservar?<svg aria-hidden="true"><use href="#i-chev"/></svg></summary><p>Una hora <span class="pend">PENDIENTE: confirmar</span>. Es el bloque más común y alcanza para varios clips cortos si llegas con el guion listo.</p></details>
+      <details><summary>¿Qué incluye el alquiler?<svg aria-hidden="true"><use href="#i-chev"/></svg></summary><p>Las cinco áreas, las luces y el micrófono ya instalados. Solo traes tu idea, tu cámara o tu teléfono.</p></details>
+      <details><summary>¿Puedo traer mi propio equipo?<svg aria-hidden="true"><use href="#i-chev"/></svg></summary><p>Sí. Si traes tus luces, cámaras o micrófonos, también caben.</p></details>
+      <details><summary>¿Dónde queda?<svg aria-hidden="true"><use href="#i-chev"/></svg></summary><p>En la quinta 101, en Valencia, Venezuela. <span class="pend">PENDIENTE: dirección exacta</span> Te mandamos la ubicación al confirmar.</p></details>
+
+      <p class="faq-group">Antes de decidir</p>
+      <details><summary>¿16 m² no es muy chico?<svg aria-hidden="true"><use href="#i-chev"/></svg></summary><p>Es chico a propósito. Para redes, entrevistas, producto y contenido a cámara no hace falta más, y un espacio armado hace que grabes más rápido. Si tu proyecto necesita una producción grande, te lo decimos de frente.</p></details>
+      <details><summary>¿Cuántas personas caben?<svg aria-hidden="true"><use href="#i-chev"/></svg></summary><p>La mesa de 6 puestos sirve para grabar a varias personas a la vez. Para entrevistas está el spot de dos puestos.</p></details>
+      <details><summary>No tengo equipo. ¿Me sirve igual?<svg aria-hidden="true"><use href="#i-chev"/></svg></summary><p>Sí. Las luces y el micrófono ya están montados, y con un buen teléfono puedes grabar.</p></details>
+      <details><summary>¿Cuánto puedo grabar en una hora?<svg aria-hidden="true"><use href="#i-chev"/></svg></summary><p>Depende de cómo llegues. Con guion y ropa lista, en un bloque salen varios clips cortos. Si quieres un lote grande, la jornada rinde más.</p></details>
+      <details><summary>¿Ustedes graban o editan por mí?<svg aria-hidden="true"><use href="#i-chev"/></svg></summary><p>No. Te damos el espacio listo para grabar. No somos productora y no prometemos alcance ni resultados de marketing.</p></details>
+      <details><summary>¿Sirve para podcast o entrevistas?<svg aria-hidden="true"><use href="#i-chev"/></svg></summary><p>Sí. El spot de dos puestos está pensado para conversaciones a dos, con micrófono instalado.</p></details>
+      <details><summary>¿Puedo grabar producto?<svg aria-hidden="true"><use href="#i-chev"/></svg></summary><p>Sí. Las mesas auxiliares están para producto, flat lay y detalle.</p></details>
+      <details><summary>¿Vale la pena frente a grabar en casa?<svg aria-hidden="true"><use href="#i-chev"/></svg></summary><p>En casa pierdes tiempo montando, peleando con la luz y repitiendo tomas por el ruido. Aquí llegas, prendes y grabas el lote completo con la misma luz y el mismo fondo.</p></details>
+      <details><summary>¿Y si necesito cambiar la fecha?<svg aria-hidden="true"><use href="#i-chev"/></svg></summary><p><span class="pend">PENDIENTE: política de cambios</span> Escríbenos por WhatsApp y lo resolvemos.</p></details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div class="stack">
+      <img src="/img/logo-indigo.png" alt="Quinta Estudio" width="206" height="60">
+    </div>
+    <address>
+      <span>Quinta 101 · Valencia, Venezuela</span>
+      <span>Dirección y redes: <span class="pend">PENDIENTE</span></span>
+      <span class="legal">© <span id="yr">2026</span> Quinta Estudio</span>
+    </address>
+  </div>
+</footer>
+
+<script>
+// Reserva: pon aquí el número de WhatsApp (solo dígitos, con código de país, p. ej. 58412...).
+// Mientras esté vacío, los botones llevan a la sección de modalidades.
+const WHATSAPP = "";
+const MSG = "Hola, quiero agendar una sesión en Quinta Estudio.";
+if (WHATSAPP) {
+  document.querySelectorAll(".js-book").forEach(a => {
+    a.href = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(MSG);
+    a.target = "_blank"; a.rel = "noopener";
+  });
+}
+
+// Áreas: resaltar la zona del esquema
+const zones = document.querySelectorAll(".zone[data-z]");
+const btns = document.querySelectorAll("#areas button");
+function setZone(z){
+  zones.forEach(el => el.classList.toggle("on", el.dataset.z === z));
+  btns.forEach(b => b.classList.toggle("on", b.dataset.z === z));
+}
+btns.forEach(b => {
+  ["mouseenter","focus","click"].forEach(ev => b.addEventListener(ev, () => setZone(b.dataset.z)));
+});
+zones.forEach(z => z.addEventListener("mouseenter", () => setZone(z.dataset.z)));
+document.getElementById("areas").addEventListener("mouseleave", () => setZone(null));
+document.getElementById("plan").addEventListener("mouseleave", () => setZone(null));
+
+// Entradas: fade-up 280 ms, escalonado
+const io = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+}, { threshold: .12, rootMargin: "0px 0px -40px 0px" });
+document.querySelectorAll(".rv").forEach(el => {
+  const sib = [...el.parentElement.children].filter(c => c.classList.contains("rv"));
+  el.style.transitionDelay = Math.min(sib.indexOf(el), 6) * 60 + "ms";
+  io.observe(el);
+});
+
+// Nav con borde al hacer scroll
+const nav = document.getElementById("nav");
+addEventListener("scroll", () => nav.classList.toggle("scrolled", scrollY > 8), { passive: true });
+document.getElementById("yr").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
