@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Quinta Estudio · Tu contenido, grabado como se debe</title>
-<meta name="description" content="Estudio de creación de contenido de 16 m² en Valencia, Venezuela. Luces y micrófono ya montados. Se renta por hora o por jornada.">
+<meta name="description" content="Estudio de creación de contenido de 16 m² en Valencia, Venezuela. 16 m² con luces, micrófono y trípode. Abierto de lunes a domingo, de 8 am a 8 pm.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Quinta Estudio · Tu contenido, grabado como se debe">
-<meta property="og:description" content="16 m² con luces y micrófono ya montados. Llegas, grabas, te vas con el material.">
+<meta property="og:description" content="16 m² con luces, micrófono y trípode. Llegas, te grabas y te vas con el material listo.">
 <meta property="og:image" content="/og-image.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#241E58">
@@ -70,6 +70,7 @@ h3{font-size:clamp(20px,2.1vw,27px);line-height:1.1;font-weight:700}
 .sticker.chicle{background:var(--chicle);color:#fff}
 .badge{display:inline-block;padding:8px 14px;border-radius:999px;background:var(--indigo-50);color:var(--indigo-800);font:700 11px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase}
 
+.sticker.flat{transform:none}
 /* pendiente marker */
 .pend{display:inline-block;font:500 .82em/1.3 var(--mono);background:var(--mandarina-100);color:#A3401B;border:1.5px dashed #E8875F;border-radius:6px;padding:1px 7px}
 
@@ -191,6 +192,35 @@ section{position:relative}
 .plan-card.soon{background:transparent;border:2px dashed var(--indigo-200);box-shadow:none}
 .plan-card.soon .sticker{position:absolute;top:-12px;right:22px}
 .plan-card .btn{margin-top:26px;justify-content:center}
+.plan-card .price small{font-size:16px;opacity:.7}
+.plan-card .hrs{font:500 13px/1 var(--mono);margin:-4px 0 14px;opacity:.85}
+
+/* agenda (formulario WhatsApp) */
+.book{background:var(--blanco);border-radius:32px;padding:46px 44px;box-shadow:var(--shadow);margin-top:54px;display:grid;grid-template-columns:.8fr 1.2fr;gap:50px;align-items:start}
+.book h3{font-size:clamp(26px,3vw,38px);margin:14px 0 14px}
+.book .body{font-size:16px}
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.fgrid .full{grid-column:1/-1}
+.f label,.f legend{display:block;font:700 12px/1 var(--sans);letter-spacing:.11em;text-transform:uppercase;color:var(--n600);margin-bottom:9px}
+.f input,.f select,.f textarea{width:100%;font:500 16px/1.3 var(--sans);color:var(--n900);background:var(--crema-50);border:2px solid var(--n200);border-radius:14px;padding:13px 14px;transition:border-color 160ms}
+.f textarea{resize:vertical;min-height:80px}
+.f input:focus,.f select:focus,.f textarea:focus{outline:none;border-color:var(--indigo-500)}
+fieldset.f{border:0}
+.opts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.opts label{all:unset;box-sizing:border-box;cursor:pointer;display:grid;gap:6px;border:2px solid var(--n200);border-radius:16px;padding:14px;background:var(--crema-50);transition:border-color 160ms,background 160ms}
+.opts label b{font:700 15px/1.2 var(--sans);color:var(--indigo-900)}
+.opts label span{font:500 13px/1 var(--mono);color:var(--indigo-600)}
+.opts input{position:absolute;opacity:0;pointer-events:none}
+.opts label:has(input:checked){border-color:var(--indigo-800);background:var(--indigo-50)}
+.opts label:has(input:focus-visible){outline:2px solid var(--indigo-500);outline-offset:3px}
+.book .total{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-top:24px;padding-top:22px;border-top:1px solid var(--n200)}
+.book .total .mono{font-size:15px;color:var(--indigo-800)}
+.book .err{color:#B4232F;font-size:14px;font-weight:600;margin-top:10px;min-height:1em}
+.wa{background:#1F9D55;border-color:#1F9D55}
+.wa:hover{background:#178246;border-color:#178246}
+.hide{display:none!important}
+@media (max-width:900px){.book{grid-template-columns:1fr;gap:30px;padding:34px 24px}}
+@media (max-width:560px){.fgrid,.opts{grid-template-columns:1fr}}
 .incl{display:flex;flex-wrap:wrap;gap:22px 34px;margin-top:34px;color:var(--n600);font-size:15px}
 .incl div{display:flex;align-items:center;gap:9px}
 .incl svg{width:20px;height:20px;color:var(--indigo-600)}
@@ -242,6 +272,7 @@ footer{padding:80px 0 46px}
     <symbol id="i-mic" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><path d="M12 19v3"/></g></symbol>
     <symbol id="i-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></g></symbol>
     <symbol id="i-layout" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="7" height="9" x="3" y="3" rx="1"/><rect width="7" height="5" x="14" y="3" rx="1"/><rect width="7" height="9" x="14" y="12" rx="1"/><rect width="7" height="5" x="3" y="16" rx="1"/></g></symbol>
+    <symbol id="i-tripod" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="6" rx="1.5"/><path d="M12 8v5"/><path d="M12 13 5 22"/><path d="M12 13v9"/><path d="m12 13 7 9"/></g></symbol>
     <symbol id="i-camera" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></g></symbol>
   </defs>
 </svg>
@@ -255,7 +286,7 @@ footer{padding:80px 0 46px}
       <a href="#espacio">El espacio</a>
       <a href="#reservar">Modalidades</a>
       <a href="#preguntas">Preguntas</a>
-      <a class="btn js-book" href="#reservar">Agenda tu sesión</a>
+      <a class="btn js-book" href="#agenda">Agenda tu sesión</a>
     </nav>
   </div>
 </header>
@@ -270,14 +301,13 @@ footer{padding:80px 0 46px}
     <div>
       <p class="label rv"><span class="n">01</span> Quinta 101 · Valencia</p>
       <h1 class="rv">Tu contenido, grabado como se debe</h1>
-      <p class="lede rv">16 m² con luces y micrófono ya montados. Llegas, grabas, te vas con el material.</p>
-      <p class="body rv" style="margin-top:10px">Se renta por hora o por jornada.</p>
+      <p class="lede rv">16 m² con luces, micrófono y trípode. Llegas, te grabas y te vas con el material listo.</p>
       <div class="hero-cta rv">
-        <a class="btn js-book" href="#reservar">Agenda tu sesión <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
-        <span class="sticker mandarina">Cupos abiertos</span>
+        <a class="btn js-book" href="#agenda">Agenda tu sesión <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <span class="sticker mandarina flat">Cupos abiertos</span>
       </div>
       <div class="facts rv" aria-label="Datos del espacio">
-        <span>16 m²</span><span>5 áreas</span><span>luz + micro instalados</span>
+        <span>16 m²</span><span>5 áreas</span><span>luz + micros</span><span>trípode</span>
       </div>
     </div>
     <div class="photo-wrap rv">
@@ -319,7 +349,7 @@ footer{padding:80px 0 46px}
   <div class="wrap esp">
     <div>
       <p class="label rv"><span class="n">03</span> El espacio</p>
-      <h2 class="rv">Chico a propósito</h2>
+      <h2 class="rv">El espacio ideal para tu contenido y reuniones</h2>
       <p class="body rv">16 m² en la quinta 101. No es una productora ni un estudio de fotografía: es un ambiente bien montado para grabar contenido de redes y campañas, con cinco áreas que se acomodan a lo que vengas a grabar.</p>
       <ul class="areas rv" id="areas">
         <li><button type="button" data-z="mesa"><b>Mesa de 6 puestos</b><span>Reuniones, cursos y grabar a varias personas.</span></button></li>
@@ -329,8 +359,9 @@ footer{padding:80px 0 46px}
         <li><button type="button" data-z="silla"><b>Silla alta</b><span>Planos verticales de una persona.</span></button></li>
       </ul>
       <div class="equip rv">
-        <div><svg aria-hidden="true"><use href="#i-sun"/></svg>Luces instaladas</div>
-        <div><svg aria-hidden="true"><use href="#i-mic"/></svg>Micrófono instalado</div>
+        <div><svg aria-hidden="true"><use href="#i-sun"/></svg>Luces</div>
+        <div><svg aria-hidden="true"><use href="#i-mic"/></svg>Micrófono</div>
+        <div><svg aria-hidden="true"><use href="#i-tripod"/></svg>Trípode</div>
       </div>
       <p class="rv" style="margin-top:22px">Si traes tu propio equipo, también cabe.</p>
     </div>
@@ -424,30 +455,80 @@ footer{padding:80px 0 46px}
       <article class="plan-card main rv">
         <span class="badge">Lo más común</span>
         <h3>Por hora</h3>
-        <div class="price">$<span class="pend">PENDIENTE</span>/h</div>
-        <p>El bloque suelto. Llegas, grabas y te vas.</p>
-        <a class="btn light js-book" href="#reservar">Agenda tu sesión <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <div class="price">8 USD<small>/hora</small></div>
+        <p>El bloque suelto. Llegas, te grabas y te vas.</p>
+        <a class="btn light js-book" data-plan="hora" href="#agenda">Agenda tu sesión <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
       </article>
       <article class="plan-card rv">
         <span class="badge">Lotes grandes</span>
         <h3>Jornada</h3>
-        <div class="price">$<span class="pend">PENDIENTE</span></div>
-        <p>Un día entero de grabación para lotes grandes o varios clientes.</p>
-        <a class="btn ghost js-book" href="#reservar">Agenda tu jornada <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <div class="price">24 USD<small>/bloque</small></div>
+        <p class="hrs" style="flex:none">Bloques de 4 horas</p>
+        <p>Para grabar el lote de la semana o atender varios clientes seguidos.</p>
+        <a class="btn ghost js-book" data-plan="jornada" href="#agenda">Agenda tu jornada <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
       </article>
-      <article class="plan-card soon rv">
-        <span class="sticker chicle">Próximamente</span>
+      <article class="plan-card rv">
         <span class="badge">Mensual</span>
         <h3>Membresía</h3>
-        <div class="price" style="color:var(--n500)">—</div>
+        <div class="price">55 USD<small>/mes</small></div>
+        <p class="hrs" style="flex:none">16 horas mensuales</p>
         <p>Graba seguido. Aparta tus horas del mes.</p>
+        <a class="btn ghost js-book" data-plan="membresia" href="#agenda">Quiero la membresía <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
       </article>
     </div>
     <div class="incl rv">
       <div><svg aria-hidden="true"><use href="#i-layout"/></svg>Las cinco áreas</div>
-      <div><svg aria-hidden="true"><use href="#i-sun"/></svg>Luces instaladas</div>
-      <div><svg aria-hidden="true"><use href="#i-mic"/></svg>Micrófono instalado</div>
-      <div>Horario: <span class="pend">PENDIENTE</span></div>
+      <div><svg aria-hidden="true"><use href="#i-sun"/></svg>Luces</div>
+      <div><svg aria-hidden="true"><use href="#i-mic"/></svg>Micrófono</div>
+        <div><svg aria-hidden="true"><use href="#i-tripod"/></svg>Trípode</div>
+      <div>Horario: lunes a domingo, de 8 am a 8 pm</div>
+    </div>
+
+    <div class="book rv" id="agenda">
+      <div>
+        <span class="badge" style="background:#DFF5E8;color:#14653A">Por WhatsApp</span>
+        <h3>Agenda tu sesión</h3>
+        <p class="body">Elige la modalidad, el día y la hora. Al tocar el botón se abre WhatsApp con tu mensaje ya escrito; solo lo envías y te confirmamos.</p>
+        <p class="body" style="margin-top:14px">Lunes a domingo, de 8 am a 8 pm.<br>+58 412 642 5583</p>
+      </div>
+      <form id="bookForm" novalidate>
+        <fieldset class="f" style="margin-bottom:18px">
+          <legend>Modalidad</legend>
+          <div class="opts">
+            <label><input type="radio" name="plan" value="hora" checked><b>Por hora</b><span>8 USD/h</span></label>
+            <label><input type="radio" name="plan" value="jornada"><b>Jornada · 4 h</b><span>24 USD</span></label>
+            <label><input type="radio" name="plan" value="membresia"><b>Membresía</b><span>55 USD/mes</span></label>
+          </div>
+        </fieldset>
+        <div class="fgrid">
+          <div class="f" id="fHoras"><label for="horas">Cuántas horas</label>
+            <select id="horas" name="horas"></select></div>
+          <div class="f hide" id="fBloques"><label for="bloques">Cuántos bloques</label>
+            <select id="bloques" name="bloques"><option value="1">1 bloque (4 h)</option><option value="2">2 bloques (8 h)</option><option value="3">3 bloques (12 h)</option></select></div>
+          <div class="f"><label for="fecha" id="lFecha">Fecha</label>
+            <input type="date" id="fecha" name="fecha" required></div>
+          <div class="f"><label for="inicio" id="lInicio">Hora de inicio</label>
+            <select id="inicio" name="inicio"></select></div>
+          <div class="f"><label for="nombre">Tu nombre</label>
+            <input type="text" id="nombre" name="nombre" autocomplete="name" required></div>
+          <div class="f full"><label for="grabar">Qué vas a grabar (opcional)</label>
+            <select id="grabar" name="grabar">
+              <option value="">Elige una opción</option>
+              <option>Contenido a cámara</option>
+              <option>Podcast o entrevista</option>
+              <option>Producto</option>
+              <option>Reunión o curso</option>
+              <option>Otro</option>
+            </select></div>
+          <div class="f full"><label for="nota">Algo más (opcional)</label>
+            <textarea id="nota" name="nota" rows="2" placeholder="Cuántas personas vienen, si traes equipo, etc."></textarea></div>
+        </div>
+        <div class="total">
+          <span class="mono" id="total">Total: 8 USD</span>
+          <button class="btn wa" type="submit">Enviar por WhatsApp <svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        </div>
+        <p class="err" id="err" role="alert"></p>
+      </form>
     </div>
   </div>
 </section>
@@ -461,7 +542,7 @@ footer{padding:80px 0 46px}
       <p class="label" style="position:relative;z-index:1"><span class="n">08</span> Graba aquí</p>
       <h2>Tu próximo lote de contenido cabe en 16 m²</h2>
       <p>Elige el bloque, llega con tu idea y vete con el material.</p>
-      <a class="btn light js-book" href="#reservar">Agenda tu sesión <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a class="btn light js-book" href="#agenda">Agenda tu sesión <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
     </div>
   </div>
 </section>
@@ -475,20 +556,20 @@ footer{padding:80px 0 46px}
     </div>
     <div class="rv">
       <p class="faq-group">Cómo funciona</p>
-      <details><summary>¿Cómo reservo?<svg aria-hidden="true"><use href="#i-chev"/></svg></summary><p>Tocas "Agenda tu sesión", eliges el bloque y te escribimos por WhatsApp para confirmarlo. <span class="pend">PENDIENTE: confirmar canal</span></p></details>
-      <details><summary>¿Cuál es el horario?<svg aria-hidden="true"><use href="#i-chev"/></svg></summary><p><span class="pend">PENDIENTE: horario</span>. Si necesitas grabar fuera de ese horario, pregúntanos y vemos si se puede.</p></details>
-      <details><summary>¿Cuánto es lo mínimo que puedo reservar?<svg aria-hidden="true"><use href="#i-chev"/></svg></summary><p>Una hora <span class="pend">PENDIENTE: confirmar</span>. Es el bloque más común y alcanza para varios clips cortos si llegas con el guion listo.</p></details>
-      <details><summary>¿Qué incluye el alquiler?<svg aria-hidden="true"><use href="#i-chev"/></svg></summary><p>Las cinco áreas, las luces y el micrófono ya instalados. Solo traes tu idea, tu cámara o tu teléfono.</p></details>
+      <details><summary>¿Cómo reservo?<svg aria-hidden="true"><use href="#i-chev"/></svg></summary><p>Tocas "Agenda tu sesión", eliges la modalidad, el día y la hora, y se abre WhatsApp con tu mensaje listo. Lo envías al +58 412 642 5583 y te confirmamos.</p></details>
+      <details><summary>¿Cuál es el horario?<svg aria-hidden="true"><use href="#i-chev"/></svg></summary><p>De lunes a domingo, de 8 am a 8 pm. Si necesitas grabar fuera de ese horario, pregúntanos y vemos si se puede.</p></details>
+      <details><summary>¿Cuánto es lo mínimo que puedo reservar?<svg aria-hidden="true"><use href="#i-chev"/></svg></summary><p>Una hora, a 8 USD. Es el bloque más común y alcanza para varios clips cortos si llegas con el guion listo.</p></details>
+      <details><summary>¿Qué incluye el alquiler?<svg aria-hidden="true"><use href="#i-chev"/></svg></summary><p>Las cinco áreas, las luces, el micrófono y el trípode. Solo traes tu idea, tu cámara o tu teléfono.</p></details>
       <details><summary>¿Puedo traer mi propio equipo?<svg aria-hidden="true"><use href="#i-chev"/></svg></summary><p>Sí. Si traes tus luces, cámaras o micrófonos, también caben.</p></details>
       <details><summary>¿Dónde queda?<svg aria-hidden="true"><use href="#i-chev"/></svg></summary><p>En la quinta 101, en Valencia, Venezuela. <span class="pend">PENDIENTE: dirección exacta</span> Te mandamos la ubicación al confirmar.</p></details>
 
       <p class="faq-group">Antes de decidir</p>
-      <details><summary>¿16 m² no es muy chico?<svg aria-hidden="true"><use href="#i-chev"/></svg></summary><p>Es chico a propósito. Para redes, entrevistas, producto y contenido a cámara no hace falta más, y un espacio armado hace que grabes más rápido. Si tu proyecto necesita una producción grande, te lo decimos de frente.</p></details>
+      <details><summary>¿16 m² no es muy chico?<svg aria-hidden="true"><use href="#i-chev"/></svg></summary><p>No. Para redes, entrevistas, producto y contenido a cámara no hace falta más, y un espacio armado hace que grabes más rápido. Si tu proyecto necesita una producción grande, te lo decimos de frente.</p></details>
       <details><summary>¿Cuántas personas caben?<svg aria-hidden="true"><use href="#i-chev"/></svg></summary><p>La mesa de 6 puestos sirve para grabar a varias personas a la vez. Para entrevistas está el spot de dos puestos.</p></details>
-      <details><summary>No tengo equipo. ¿Me sirve igual?<svg aria-hidden="true"><use href="#i-chev"/></svg></summary><p>Sí. Las luces y el micrófono ya están montados, y con un buen teléfono puedes grabar.</p></details>
-      <details><summary>¿Cuánto puedo grabar en una hora?<svg aria-hidden="true"><use href="#i-chev"/></svg></summary><p>Depende de cómo llegues. Con guion y ropa lista, en un bloque salen varios clips cortos. Si quieres un lote grande, la jornada rinde más.</p></details>
+      <details><summary>No tengo equipo. ¿Me sirve igual?<svg aria-hidden="true"><use href="#i-chev"/></svg></summary><p>Sí. Las luces, el micrófono y el trípode ya están listos, y con un buen teléfono puedes grabar.</p></details>
+      <details><summary>¿Cuánto puedo grabar en una hora?<svg aria-hidden="true"><use href="#i-chev"/></svg></summary><p>Depende de cómo llegues. Con guion y ropa lista, en un bloque salen varios clips cortos. Si quieres un lote grande, el bloque de 4 horas rinde más.</p></details>
       <details><summary>¿Ustedes graban o editan por mí?<svg aria-hidden="true"><use href="#i-chev"/></svg></summary><p>No. Te damos el espacio listo para grabar. No somos productora y no prometemos alcance ni resultados de marketing.</p></details>
-      <details><summary>¿Sirve para podcast o entrevistas?<svg aria-hidden="true"><use href="#i-chev"/></svg></summary><p>Sí. El spot de dos puestos está pensado para conversaciones a dos, con micrófono instalado.</p></details>
+      <details><summary>¿Sirve para podcast o entrevistas?<svg aria-hidden="true"><use href="#i-chev"/></svg></summary><p>Sí. El spot de dos puestos está pensado para conversaciones a dos, con micrófono.</p></details>
       <details><summary>¿Puedo grabar producto?<svg aria-hidden="true"><use href="#i-chev"/></svg></summary><p>Sí. Las mesas auxiliares están para producto, flat lay y detalle.</p></details>
       <details><summary>¿Vale la pena frente a grabar en casa?<svg aria-hidden="true"><use href="#i-chev"/></svg></summary><p>En casa pierdes tiempo montando, peleando con la luz y repitiendo tomas por el ruido. Aquí llegas, prendes y grabas el lote completo con la misma luz y el mismo fondo.</p></details>
       <details><summary>¿Y si necesito cambiar la fecha?<svg aria-hidden="true"><use href="#i-chev"/></svg></summary><p><span class="pend">PENDIENTE: política de cambios</span> Escríbenos por WhatsApp y lo resolvemos.</p></details>
@@ -512,16 +593,75 @@ footer{padding:80px 0 46px}
 </footer>
 
 <script>
-// Reserva: pon aquí el número de WhatsApp (solo dígitos, con código de país, p. ej. 58412...).
-// Mientras esté vacío, los botones llevan a la sección de modalidades.
-const WHATSAPP = "";
-const MSG = "Hola, quiero agendar una sesión en Quinta Estudio.";
-if (WHATSAPP) {
-  document.querySelectorAll(".js-book").forEach(a => {
-    a.href = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(MSG);
-    a.target = "_blank"; a.rel = "noopener";
-  });
+// Reserva por WhatsApp: número con código de país, solo dígitos.
+const WHATSAPP = "584126425583";
+const OPEN = 8, CLOSE = 20; // 8 am a 8 pm
+const PLANS = {
+  hora:      { name: "Por hora",  price: 8 },
+  jornada:   { name: "Jornada (bloque de 4 horas)", price: 24 },
+  membresia: { name: "Membresía mensual (16 horas)", price: 55 }
+};
+const form = document.getElementById("bookForm");
+const $ = id => document.getElementById(id);
+const fmtH = h => { const ap = h < 12 ? "am" : "pm"; const x = h % 12 || 12; return x + ":00 " + ap; };
+const plan = () => form.plan.value;
+const duration = () => plan() === "hora" ? +$("horas").value : plan() === "jornada" ? 4 * +$("bloques").value : 0;
+
+for (let h = 1; h <= CLOSE - OPEN; h++) $("horas").add(new Option(h + (h === 1 ? " hora" : " horas"), h));
+const today = new Date(); today.setMinutes(today.getMinutes() - today.getTimezoneOffset());
+$("fecha").min = today.toISOString().slice(0, 10);
+
+function fillStarts(){
+  const d = duration() || 1, sel = $("inicio"), prev = +sel.value;
+  sel.innerHTML = "";
+  for (let h = OPEN; h + d <= CLOSE; h++) sel.add(new Option(fmtH(h) + (duration() ? " a " + fmtH(h + d) : ""), h));
+  if ([...sel.options].some(o => +o.value === prev)) sel.value = prev;
 }
+function update(){
+  const p = plan();
+  $("fHoras").classList.toggle("hide", p !== "hora");
+  $("fBloques").classList.toggle("hide", p !== "jornada");
+  $("lFecha").textContent = p === "membresia" ? "Primer día" : "Fecha";
+  $("lInicio").textContent = p === "membresia" ? "Hora de inicio del primer día" : "Hora de inicio";
+  // no permitir más bloques de los que caben en el día
+  [...$("bloques").options].forEach(o => o.disabled = 4 * +o.value > CLOSE - OPEN);
+  fillStarts();
+  const total = p === "hora" ? 8 * +$("horas").value : p === "jornada" ? 24 * +$("bloques").value : 55;
+  $("total").textContent = "Total: " + total + " USD" + (p === "membresia" ? " al mes" : "");
+}
+form.addEventListener("change", update);
+update();
+
+document.querySelectorAll(".js-book[data-plan]").forEach(a => a.addEventListener("click", () => {
+  form.querySelector('input[name=plan][value="' + a.dataset.plan + '"]').checked = true; update();
+}));
+
+form.addEventListener("submit", e => {
+  e.preventDefault();
+  const nombre = $("nombre").value.trim(), fecha = $("fecha").value;
+  if (!fecha) { $("err").textContent = "Elige una fecha."; $("fecha").focus(); return; }
+  if (!nombre) { $("err").textContent = "Escribe tu nombre."; $("nombre").focus(); return; }
+  $("err").textContent = "";
+  const p = plan(), d = duration(), start = +$("inicio").value;
+  const dia = new Date(fecha + "T12:00").toLocaleDateString("es-VE", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
+  const total = $("total").textContent.replace("Total: ", "");
+  const lines = [
+    "Hola, quiero agendar en Quinta Estudio.",
+    "",
+    "Nombre: " + nombre,
+    "Modalidad: " + PLANS[p].name,
+  ];
+  if (p === "hora") lines.push("Horas: " + d);
+  if (p === "jornada") lines.push("Bloques: " + $("bloques").value + " (" + d + " horas)");
+  lines.push((p === "membresia" ? "Primer día: " : "Fecha: ") + dia);
+  lines.push("Horario: " + fmtH(start) + (d ? " a " + fmtH(start + d) : ""));
+  if ($("grabar").value) lines.push("Voy a grabar: " + $("grabar").value);
+  if ($("nota").value.trim()) lines.push("Nota: " + $("nota").value.trim());
+  lines.push("Total: " + total);
+  const url = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(lines.join("\n"));
+  const link = Object.assign(document.createElement("a"), { href: url, target: "_blank", rel: "noopener" });
+  document.body.appendChild(link); link.click(); link.remove();
+});
 
 // Áreas: resaltar la zona del esquema
 const zones = document.querySelectorAll(".zone[data-z]");
