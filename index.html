@@ -96,14 +96,11 @@ h3{font-size:clamp(20px,2.1vw,27px);line-height:1.1;font-weight:700}
 
 /* hero */
 .hero{position:relative;padding:72px 0 110px;overflow:hidden}
-.hero .grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;position:relative;z-index:1}
+.hero .wrap{position:relative;z-index:1}
+.hero h1{max-width:11ch}
 .hero-cta{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:36px}
 .facts{display:flex;gap:10px;flex-wrap:wrap;margin-top:40px}
 .facts span{font:500 13px/1 var(--mono);color:var(--indigo-600);background:var(--blanco);border-radius:999px;padding:10px 14px;box-shadow:0 6px 18px -10px rgba(36,30,88,.3)}
-.photo{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:32px;background:var(--crema-200);box-shadow:var(--shadow-hi)}
-.hero .photo-wrap{position:relative}
-.hero .photo-wrap .sticker{position:absolute;bottom:34px;left:-26px;z-index:2;font-size:13px;padding:12px 18px}
-@media (max-width:900px){.hero .grid{grid-template-columns:1fr}.hero .photo{aspect-ratio:4/3}.hero .photo-wrap .sticker{left:16px;bottom:-14px}}
 
 /* sections */
 section{position:relative}
@@ -123,7 +120,7 @@ section{position:relative}
 /* espacio (dark) */
 .dark{background:var(--indigo-800);color:var(--indigo-200);overflow:hidden}
 .esp{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:start;position:relative;z-index:1}
-.areas{list-style:none;margin:30px 0 26px;border-top:1px solid rgba(255,255,255,.14)}
+.areas{list-style:none;margin:0 0 26px;border-top:1px solid rgba(255,255,255,.14)}
 .areas li{border-bottom:1px solid rgba(255,255,255,.14)}
 .areas li{display:grid;grid-template-columns:200px 1fr;gap:16px;padding:15px 0}
 .areas b{color:var(--crema-50);font-weight:700}
@@ -133,11 +130,10 @@ section{position:relative}
 .equip svg{width:20px;height:20px;color:var(--lila)}
 @media (max-width:960px){.esp{grid-template-columns:1fr;gap:50px}.areas li{grid-template-columns:1fr;gap:2px}}
 
-.fotos{display:grid;gap:26px;position:relative}
-.fotos img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:24px}
-.fotos .alta img{aspect-ratio:1;object-position:50% 90%}
-.fotos figcaption{margin-top:12px;font:500 13px/1.3 var(--mono);color:var(--indigo-200)}
-.fotos .sticker{position:absolute;top:-16px;right:-10px;z-index:2;transform:rotate(5deg)}
+.fotos{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:64px;position:relative;z-index:1}
+.fotos img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:20px}
+.fotos figcaption{margin-top:10px;font:500 13px/1.3 var(--mono);color:var(--indigo-200)}
+@media (max-width:700px){.fotos{grid-template-columns:repeat(3,58vw);gap:12px;margin-top:44px;overflow-x:auto;scroll-snap-type:x proximity;scroll-padding-left:28px}.fotos figure{scroll-snap-align:start}}
 
 /* problems */
 .probs{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:start}
@@ -273,21 +269,16 @@ footer{padding:80px 0 46px}
 <section class="hero">
   <svg class="blob" viewBox="0 0 400 400" style="width:620px;right:-170px;top:-190px" aria-hidden="true"><path fill="var(--lila-100)" d="M318 64c52 44 72 128 48 196s-96 124-176 120S30 316 14 240 34 82 104 40s162-20 214 24z"/></svg>
   <svg class="blob" viewBox="0 0 200 200" style="width:240px;left:-110px;bottom:-60px" aria-hidden="true"><path fill="var(--mandarina-100)" d="M152 30c30 26 44 74 28 110s-62 60-104 50S6 140 10 96 44 12 86 6s36-2 66 24z"/></svg>
-  <div class="wrap grid">
-    <div>
-      <p class="label rv"><span class="n">01</span> Quinta 101 · Valencia</p>
-      <h1 class="rv">Tu contenido, grabado como se debe</h1>
-      <p class="lede rv">16 m² con luces, micrófono y trípode. Llegas, te grabas y te vas con el material listo.</p>
-      <div class="hero-cta rv">
-        <a class="btn js-book" href="#agenda">Agenda tu sesión <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
-        <span class="sticker mandarina flat">Cupos abiertos</span>
-      </div>
-      <div class="facts rv" aria-label="Datos del espacio">
-        <span>16 m²</span><span>5 áreas</span><span>luz + micros</span><span>trípode</span>
-      </div>
+  <div class="wrap">
+    <p class="label rv"><span class="n">01</span> Quinta 101 · Valencia</p>
+    <h1 class="rv">Tu contenido, grabado como se debe</h1>
+    <p class="lede rv">16 m² con luces, micrófono y trípode. Llegas, te grabas y te vas con el material listo.</p>
+    <div class="hero-cta rv">
+      <a class="btn js-book" href="#agenda">Agenda tu sesión <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <span class="sticker mandarina flat">Cupos abiertos</span>
     </div>
-    <div class="photo-wrap rv">
-      <img class="photo" src="/img/estudio-mesa.jpg" alt="Mesa de trabajo negra con sillas junto al ventanal del estudio" width="1280" height="960" fetchpriority="high">
+    <div class="facts rv" aria-label="Datos del espacio">
+      <span>16 m²</span><span>5 áreas</span><span>luz + micros</span><span>trípode</span>
     </div>
   </div>
 </section>
@@ -325,6 +316,8 @@ footer{padding:80px 0 46px}
       <p class="label rv"><span class="n">03</span> El espacio</p>
       <h2 class="rv">El espacio ideal para tu contenido y reuniones</h2>
       <p class="body rv">16 m² en la quinta 101. No es una productora ni un estudio de fotografía: es un ambiente bien montado para grabar contenido de redes y campañas, con cinco áreas que se acomodan a lo que vengas a grabar.</p>
+    </div>
+    <div>
       <ul class="areas rv">
         <li><b>Mesa de 6 puestos</b><span>Reuniones, cursos y grabar a varias personas.</span></li>
         <li><b>Fondo sólido</b><span>Contenido a cámara y retrato de marca.</span></li>
@@ -339,17 +332,20 @@ footer{padding:80px 0 46px}
       </div>
       <p class="rv" style="margin-top:22px">Si traes tu propio equipo, también cabe.</p>
     </div>
-    <div class="fotos rv">
-      <span class="sticker lila">16 m²</span>
-      <figure>
-        <img src="/img/estudio-spot.jpg" alt="Dos butacas grises con mesas auxiliares y plantas sobre una alfombra" width="1280" height="960" loading="lazy">
-        <figcaption>Spot de dos puestos</figcaption>
-      </figure>
-      <figure class="alta">
-        <img src="/img/estudio-silla.jpg" alt="Silla alta blanca frente a una pared lisa de color claro" width="960" height="1280" loading="lazy">
-        <figcaption>Silla alta</figcaption>
-      </figure>
-    </div>
+  </div>
+  <div class="wrap fotos rv" tabindex="0" role="group" aria-label="Fotos del estudio">
+    <figure>
+      <img src="/img/estudio-mesa.jpg" alt="Mesa de trabajo negra con sillas junto al ventanal del estudio" width="1280" height="960" loading="lazy">
+      <figcaption>Mesa de 6 puestos</figcaption>
+    </figure>
+    <figure>
+      <img src="/img/estudio-spot.jpg" alt="Dos butacas grises con mesas auxiliares y plantas sobre una alfombra" width="1280" height="960" loading="lazy">
+      <figcaption>Spot de dos puestos</figcaption>
+    </figure>
+    <figure>
+      <img src="/img/estudio-silla.jpg" alt="Silla alta blanca frente a una pared lisa de color claro" width="960" height="1280" loading="lazy" style="object-position:50% 90%">
+      <figcaption>Silla alta</figcaption>
+    </figure>
   </div>
 </section>
 
