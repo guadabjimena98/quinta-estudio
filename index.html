@@ -100,11 +100,7 @@ h3{font-size:clamp(20px,2.1vw,27px);line-height:1.1;font-weight:700}
 .hero-cta{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:36px}
 .facts{display:flex;gap:10px;flex-wrap:wrap;margin-top:40px}
 .facts span{font:500 13px/1 var(--mono);color:var(--indigo-600);background:var(--blanco);border-radius:999px;padding:10px 14px;box-shadow:0 6px 18px -10px rgba(36,30,88,.3)}
-.photo{position:relative;aspect-ratio:4/5;border-radius:32px;background:
-  repeating-linear-gradient(-45deg,var(--crema-200) 0 14px,var(--crema-300) 14px 15px);
-  box-shadow:var(--shadow-hi);display:grid;place-items:center;text-align:center;color:var(--n600);border:2px dashed var(--crema-300)}
-.photo .ph{display:grid;gap:10px;justify-items:center;font:700 11px/1.3 var(--sans);letter-spacing:.12em;text-transform:uppercase;padding:20px}
-.photo .ph svg{width:26px;height:26px;color:var(--indigo-600)}
+.photo{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:32px;background:var(--crema-200);box-shadow:var(--shadow-hi)}
 .hero .photo-wrap{position:relative}
 .hero .photo-wrap .sticker{position:absolute;bottom:34px;left:-26px;z-index:2;font-size:13px;padding:12px 18px}
 @media (max-width:900px){.hero .grid{grid-template-columns:1fr}.hero .photo{aspect-ratio:4/3}.hero .photo-wrap .sticker{left:16px;bottom:-14px}}
@@ -151,6 +147,11 @@ section{position:relative}
 .equip div{display:flex;align-items:center;gap:8px}
 .equip svg{width:20px;height:20px;color:var(--lila)}
 @media (max-width:960px){.esp{grid-template-columns:1fr;gap:50px}.areas button{grid-template-columns:1fr;gap:2px}}
+
+.fotos{display:grid;grid-template-columns:16fr 9fr;gap:22px;margin-top:80px;position:relative;z-index:1}
+.fotos img{width:100%;height:auto;border-radius:24px;background:rgba(255,255,255,.07)}
+.fotos figcaption{margin-top:14px;font:500 13px/1.3 var(--mono);color:var(--indigo-200)}
+@media (max-width:700px){.fotos{grid-template-columns:1fr;margin-top:56px;gap:30px}}
 
 /* proof */
 .logos{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:46px}
@@ -273,7 +274,6 @@ footer{padding:80px 0 46px}
     <symbol id="i-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></g></symbol>
     <symbol id="i-layout" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="7" height="9" x="3" y="3" rx="1"/><rect width="7" height="5" x="14" y="3" rx="1"/><rect width="7" height="9" x="14" y="12" rx="1"/><rect width="7" height="5" x="3" y="16" rx="1"/></g></symbol>
     <symbol id="i-tripod" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="6" rx="1.5"/><path d="M12 8v5"/><path d="M12 13 5 22"/><path d="M12 13v9"/><path d="m12 13 7 9"/></g></symbol>
-    <symbol id="i-camera" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></g></symbol>
   </defs>
 </svg>
 
@@ -311,9 +311,7 @@ footer{padding:80px 0 46px}
       </div>
     </div>
     <div class="photo-wrap rv">
-      <div class="photo" role="img" aria-label="Foto del estudio (pendiente)">
-        <div class="ph"><svg aria-hidden="true"><use href="#i-camera"/></svg>Foto del espacio en uso<br><span class="pend">PENDIENTE</span></div>
-      </div>
+      <img class="photo" src="/img/estudio-mesa.jpg" alt="Mesa de trabajo negra con sillas junto al ventanal del estudio" width="1280" height="960" fetchpriority="high">
     </div>
   </div>
 </section>
@@ -377,6 +375,16 @@ footer{padding:80px 0 46px}
       </div>
       <div class="plan-cap"><span>esquema ilustrativo · no a escala</span><span>4 × 4 m</span></div>
     </div>
+  </div>
+  <div class="wrap fotos">
+    <figure class="rv">
+      <img src="/img/estudio-spot.jpg" alt="Dos butacas grises con mesas auxiliares y plantas sobre una alfombra" width="1280" height="960" loading="lazy">
+      <figcaption>Spot de dos puestos</figcaption>
+    </figure>
+    <figure class="rv">
+      <img src="/img/estudio-silla.jpg" alt="Silla alta blanca frente a una pared lisa de color claro" width="960" height="1280" loading="lazy">
+      <figcaption>Silla alta</figcaption>
+    </figure>
   </div>
 </section>
 
